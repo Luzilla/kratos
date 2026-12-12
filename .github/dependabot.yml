@@ -18,6 +18,9 @@ updates:
         update-types:
           - minor
           - patch
+      go-major:
+        update-types:
+          - major
 
   - package-ecosystem: npm
     directories:
@@ -32,6 +35,9 @@ updates:
         update-types:
           - minor
           - patch
+      npm-major:
+        update-types:
+          - major
 
   - package-ecosystem: docker
     directory: /.docker
