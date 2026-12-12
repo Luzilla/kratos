@@ -24,7 +24,7 @@
     "@types/node": "24.10.0",
     "@types/yamljs": "0.2.34",
     "chrome-remote-interface": "0.34.0",
-    "cypress": "14.4.0",
+    "cypress": "16.5.0",
     "dayjs": "1.11.23",
     "dotenv": "17.2.3",
     "got": "14.6.3",
