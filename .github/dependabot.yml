@@ -11,6 +11,10 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      go-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
       koanf:
         patterns:
           - "github.com/knadh/koanf*"
@@ -34,6 +38,10 @@ updates:
     cooldown:
       default-days: 7
     groups:
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
       npm-minor-patch:
         update-types:
           - minor
